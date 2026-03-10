@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Танатос</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Игровой экран -->
+  <div id="game-screen">
+
+    <div class="your-character">
+      <div class="character-emoji" id="character-emoji"></div>
+      <!-- Имя персонажа получается из JS -->
+      <h2 class="character-name" id="character-name"></h2>
+    </div>
+
+    <div class="container">
+      <div class="states">
+        <!-- Статистика -->
+        <div class="state" id="water">
+          <div class="name">Вода</div>
+          <span class="count"></span>
+        </div>
+        <div class="state" id="food">
+          <div class="name">Еда</div>
+          <span class="count"></span>
+        </div>
+        <div class="state" id="energy">
+          <div class="name">Энергия</div>
+          <span class="count"></span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <!-- Действия -->
+        <button class="action" id="drink">Выпить</button>
+        <button class="action" id="eat">Поесть</button>
+        <button class="action" id="rest">Отдохнуть</button>
+      </div>
+
+      <!-- пауза -->
+      <div class="pause-wrap">
+        <button id="pause-btn">Пауза</button>
+      </div>
+
+      <div class="alert">Перезагрузите страницу, чтобы начать сначала</div>
+      <!-- Алерт, если персонаж умрёт -->
+
+      <!-- логи событий -->
+      <div class="log-block">
+        <h3>Лог событий</h3>
+        <ul id="log"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

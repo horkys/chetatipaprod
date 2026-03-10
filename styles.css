@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.your-character {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.character-emoji {
+  font-size: 80px;
+}
+
+.character-name {
+  margin-top: 8px;
+  font-size: 24px;
+}
+
+.character-desc {
+  color: #555;
+  margin-top: 4px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.states {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+}
+
+.state {
+  text-align: center;
+}
+
+.state .name {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.state .count {
+  font-size: 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.action {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #eee;
+}
+
+.action:hover {
+  background: #ddd;
+}
+
+.action:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.alert {
+  display: none;
+  background: #fdd;
+  border: 1px solid #f99;
+  border-radius: 4px;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #900;
+}
+
+/* ─── Экран выбора ─── */
+#select-screen {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#select-screen h1 {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.char-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.char-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px 20px;
+  background: #fff;
+  cursor: pointer;
+  text-align: center;
+  width: 130px;
+}
+
+.char-card:hover {
+  background: #f0f0f0;
+}
+
+.char-card .card-emoji {
+  font-size: 40px;
+}
+
+.char-card .card-name {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ─── Пауза ─── */
+.pause-wrap {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+#pause-btn {
+  padding: 6px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: #eee;
+}
+
+#pause-btn:hover {
+  background: #ddd;
+}
+
+.log-block h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+#log {
+  list-style: none;
+  font-size: 13px;
+  color: #555;
+  max-height: 180px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+#log li {
+  padding: 2px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#log li:last-child {
+  border-bottom: none;
+}
