@@ -93,51 +93,7 @@ body {
   color: #900;
 }
 
-/* ─── Экран выбора ─── */
-#select-screen {
-  text-align: center;
-  padding: 40px 20px;
-}
-
-#select-screen h1 {
-  font-size: 22px;
-  margin-bottom: 24px;
-}
-
-.char-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  max-width: 500px;
-  margin: 0 auto;
-}
-
-.char-card {
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  padding: 16px 20px;
-  background: #fff;
-  cursor: pointer;
-  text-align: center;
-  width: 130px;
-}
-
-.char-card:hover {
-  background: #f0f0f0;
-}
-
-.char-card .card-emoji {
-  font-size: 40px;
-}
-
-.char-card .card-name {
-  margin-top: 8px;
-  font-size: 14px;
-  font-weight: bold;
-}
-
-/* ─── Пауза ─── */
+/*Пауза */
 .pause-wrap {
   text-align: center;
   margin-bottom: 12px;
